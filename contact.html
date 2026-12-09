@@ -4,33 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
- <nav>
-            
-             <a href="home.html">Home</a>
-                <a href="about.html">About Me</a>
-                <a href="skills.html">Skills and Education</a>
-                <a href="projects.html">Projects and Achievements</a>
-                <a href="media.html">My Media and Interests</a>
-                <a href="contact.html">Contact Me</a>
-        </nav>
+<body class="contact">
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="skills.html">Skills and Education</a>
+        <a href="projects.html">Projects and Achievements</a>
+        <a href="media.html">My Media and Interests</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
     <header>
         <h1>Contact Me</h1>
-        <p>If you enjoyed my page send me a message.</p>
-
-       
+        <p>If you enjoyed my page, send me a message.</p>
     </header>
 
     <main>
         <section>
             <h2>Contact Information</h2>
-            <p>Email: <a href="email@gmail.com">netsanetmulugeta27@gmail.com</a></p>
+            <p>Email: <a href="mailto:netsanetmulugeta27@gmail.com">netsanetmulugeta27@gmail.com</a></p>
             <p>Location: Addis Ababa, Ethiopia</p>
         </section>
 
         <section>
-            <h2>Make sure to leave a Message</h2>
+            <h2>Leave a Message</h2>
 
             <form action="#" method="post">
 
@@ -54,7 +53,7 @@
                         <label for="phone">Phone Number:</label>
                         <input type="tel" id="phone" name="phone"
                                placeholder="Enter your phone number"
-                               pattern="[0-9+ -]{7,20}">
+                               pattern="[0-9+ \-]{7,20}">
                     </p>
                 </fieldset>
 
@@ -65,7 +64,7 @@
                         <label for="subject">Subject:</label>
                         <select id="subject" name="subject" required>
                             <option value="">-- Select a Subject --</option>
-                            <option value="general">General </option>
+                            <option value="general">General</option>
                             <option value="education">Education</option>
                             <option value="projects">Projects</option>
                             <option value="other">Other</option>
@@ -82,7 +81,7 @@
                     </p>
 
                     <p>
-                        <label for="message">Your Message:</label><br>
+                        <label for="message">Your Message:</label>
                         <textarea id="message" name="message"
                                   rows="6" cols="40"
                                   placeholder="Write your message here..."
@@ -109,6 +108,5 @@
         <p>&copy; 2026 My Personal Website.</p>
         <p><a href="home.html">Return to Home</a></p>
     </footer>
-
 </body>
 </html>

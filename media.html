@@ -4,86 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Media and Interests</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<nav>
-             <a href="home.html">Home</a>
-                <a href="about.html">About Me</a>
-                <a href="skills.html">Skills and Education</a>
-                <a href="projects.html">Projects and Achievements</a>
-                <a href="media.html">My Media and Interests</a>
-                <a href="contact.html">Contact Me</a>
-        </nav>
+<body class="media">
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="skills.html">Skills and Education</a>
+        <a href="projects.html">Projects and Achievements</a>
+        <a href="media.html">My Media and Interests</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
     <header>
         <h1>My Media and Interests</h1>
         <p>Welcome to my media page, here are my interests.</p>
-
-        
     </header>
 
     <main>
         <section>
             <h2>My Interests</h2>
-
-
             <ul>
                 <li>Listening to music</li>
                 <li>Exploring technology</li>
-                <li>Reading books </li>
+                <li>Reading books</li>
             </ul>
         </section>
 
         <section>
             <h2>My Favorite Image</h2>
-
             <figure>
-                <img src="download.jpg"
-                     alt="An image representing my interests"
-                     width="400" height="300">
+                <img src="download.jpg" alt="An image representing my interests" width="50" height="50">
+                <figcaption>An image that represents my interests.</figcaption>
             </figure>
         </section>
 
         <section>
             <h2>My Favorite Audio</h2>
-
             <audio controls>
-                <source src="aduio.mp3" type="audio/mpeg"> 
+                <source src="aduio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
             </audio>
-
         </section>
 
         <section>
             <h2>My Favorite Video</h2>
-
             <p>Watch a video from my local media folder.</p>
-
             <video width="400" controls>
                 <source src="1.mp4" type="video/mp4">
+                Your browser does not support the video element.
             </video>
         </section>
 
         <section>
             <h2>Educational YouTube Video</h2>
-
-            <p>Watch a tutorial on html.</p>
-
+            <p>Watch a tutorial on HTML.</p>
             <iframe
                 width="560"
-                height="315"
-                src="https://youtu.be/qz0aGYrrlhU?si=xVElKP1CmA6sFAap"
+                height="215"
+                src="https://www.youtube.com/embed/qz0aGYrrlhU"
                 title="HTML Tutorial for Beginners"
                 allowfullscreen>
             </iframe>
         </section>
-
-        
     </main>
 
     <footer>
-       
         <p><a href="home.html">Return to Home</a></p>
         <p><a href="contact.html">Contact Me</a></p>
     </footer>
-
 </body>
 </html>

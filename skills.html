@@ -4,31 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills and Education</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
- <nav>
-                <a href="home.html">Home</a>
-                <a href="about.html">About Me</a>
-                <a href="skills.html">Skills and Education</a>
-                <a href="projects.html">Projects and Achievements</a>
-                <a href="media.html">My Media and Interests</a>
-                <a href="contact.html">Contact Me</a>
-            
-        </nav>
+<body class="skills">
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="skills.html">Skills and Education</a>
+        <a href="projects.html">Projects and Achievements</a>
+        <a href="media.html">My Media and Interests</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
     <header>
         <h1>My Skills and Education</h1>
         <p>This page presents my educational background and learning progress.</p>
-
-       
     </header>
 
     <main>
         <section>
             <h2>My Education</h2>
 
-            <table border="1">
+            <table>
                 <caption>My Educational Background</caption>
-
                 <thead>
                     <tr>
                         <th scope="col">Level</th>
@@ -37,26 +35,23 @@
                         <th scope="col">Status</th>
                     </tr>
                 </thead>
-
                 <tbody>
                     <tr>
                         <td>Primary Education</td>
-                        <td>Abunu gorgorios</td>
+                        <td>Abunu Gorgorios</td>
                         <td>General Education</td>
                         <td>Completed</td>
                     </tr>
-
                     <tr>
                         <td>Secondary Education</td>
                         <td>Ethioparents</td>
                         <td>General Education</td>
                         <td>Completed</td>
                     </tr>
-
                     <tr>
                         <td>Higher Education</td>
                         <td>AASTU</td>
-                        <td>My Field of Study</td>
+                        <td>Software Engineering</td>
                         <td>In Progress</td>
                     </tr>
                 </tbody>
@@ -66,9 +61,8 @@
         <section>
             <h2>My Technical Skills</h2>
 
-            <table border="1">
+            <table>
                 <caption>Skills and Learning Progress</caption>
-
                 <thead>
                     <tr>
                         <th scope="col">Skill</th>
@@ -76,27 +70,34 @@
                         <th scope="col">Progress</th>
                     </tr>
                 </thead>
-
                 <tbody>
                     <tr>
                         <td>HTML</td>
                         <td>Creating the structure of web pages</td>
-                        <td>
-                            <progress value="70" max="100">70%</progress>
-                        </td>
+                        <td><progress value="70" max="100">70%</progress></td>
                     </tr>
-
                     <tr>
                         <td>Computer Skills</td>
                         <td>Using computers and common applications</td>
-                        <td>
-                            <progress value="55" max="100">55%</progress>
-                        </td>
+                        <td><progress value="55" max="100">55%</progress></td>
                     </tr>
                 </tbody>
             </table>
+        </section>
 
-            
+        <section>
+            <h2>Key Terms</h2>
+
+            <dl>
+                <dt>HTML</dt>
+                <dd>The markup language used to structure content on web pages.</dd>
+
+                <dt>CSS</dt>
+                <dd>The language used to control the appearance and layout of web pages.</dd>
+
+                <dt>Responsive design</dt>
+                <dd>Building pages that adapt to desktop, tablet, and mobile screens.</dd>
+            </dl>
         </section>
 
         <section>
@@ -109,20 +110,26 @@
 
             <p>Weekly learning target:</p>
             <meter value="5" min="0" max="7">5 out of 7 days</meter>
+
+            <h4>My Learning Plan</h4>
+
+            <details>
+                <summary>What am I learning this month?</summary>
+                <p>I am learning CSS to style my personal website.</p>
+            </details>
+
+            <details>
+                <summary>What do I want to learn next?</summary>
+                <p>JavaScript, so my pages can become interactive.</p>
+            </details>
         </section>
 
         <section>
             <h2>Learning Resources</h2>
 
-            <p>
-                <a href="https://www.w3schools.com/html/">
-                Learn HTML at W3Schools</a>
-            </p>
+            <p><a href="https://www.w3schools.com/html/">Learn HTML at W3Schools</a></p>
 
-            <p>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-                Read the MDN HTML documentation</a>
-            </p>
+            <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Read the MDN HTML documentation</a></p>
         </section>
     </main>
 
@@ -130,6 +137,5 @@
         <p>&copy; 2026 My Personal Website.</p>
         <p><a href="home.html">Return to Home</a></p>
     </footer>
-
 </body>
 </html>
